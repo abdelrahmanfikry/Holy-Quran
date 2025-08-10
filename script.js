@@ -44,7 +44,7 @@ quranData["1"] = [
         "text": "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ"
     },
   
-       
+       ]
     quranData["2"] = [
         {
             "chapter": 2,
@@ -31418,7 +31418,7 @@ quranData["1"] = [
         ]
     
       
-];
+;
 
    
     
@@ -31905,4 +31905,5 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // Add error handling
 window.addEventListener('error', function(e) {
     console.error('Application error:', e.error);
+
 }); 
